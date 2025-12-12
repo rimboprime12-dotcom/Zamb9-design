@@ -1,0 +1,28 @@
+/* Reset بسيط */
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+
+body { background: #f5f5f5; color: #333; text-align: center; }
+
+header { background: #1a1a1a; color: #fff; padding: 40px 20px; }
+header h1 { font-size: 2rem; margin-bottom: 10px; }
+header p { font-size: 1rem; color: #ccc; }
+
+h2 { margin: 30px 0 20px 0; font-size: 1.5rem; color: #1a1a1a; }
+
+/* Social Buttons */
+.social-buttons { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; margin-bottom: 40px; }
+.social-buttons a {
+  text-decoration: none; padding: 12px 20px; border-radius: 50px;
+  color: #fff; font-weight: bold; transition: 0.3s; min-width: 100px;
+}
+
+/* ألوان لكل حساب */
+.instagram { background: #E1306C; }
+.tiktok { background: #000; }
+.discord { background: #5865F2; }
+.youtube { background: #FF0000; }
+
+.social-buttons a:hover { transform: scale(1.1); }
+
+/* Footer */
+footer { background: #1a1a1a; color: #fff; padding: 20px; font-size: 0.9rem; }
